@@ -2,7 +2,7 @@
 `wget https://repo.anaconda.com/archive/Anaconda3-2023.07-0-Linux-x86_64.sh`
 
 2. Install Anaconda running
-`bash Anaconda-latest-Linux-x86_64.sh`
+`bash Anaconda3-2023.07-0-Linux-x86_64.sh`
 
 3. Follow installation guide (say yes to everything)
 
